@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #1A1A1A;
+  
+  --primary: #1A1A2E;
+  --primary-light: #16213E;
+  --accent: #E94560;
+  --accent-2: #0F3460;
+  --white: #FFFFFF;
+  --off-white: #F8F8F6;
+  --text-dark: #1A1A1A;
+  --text-muted: #6B7280;
+  --border: #E5E7EB;
+  --success: #10B981;
+}
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  
+  --color-primary: #1A1A2E;
+  --color-primary-light: #16213E;
+  --color-accent: #E94560;
+  --color-accent-2: #0F3460;
+  --color-off-white: #F8F8F6;
+  --color-text-dark: #1A1A1A;
+  --color-text-muted: #6B7280;
+  --color-success-green: #10B981;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Scroll suave na LP */
+html {
+  scroll-smooth: always;
+  scroll-behavior: smooth;
+}
+
+/* Grid pattern discreto */
+.grid-pattern {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(229, 231, 235, 0.15) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(229, 231, 235, 0.15) 1px, transparent 1px);
+}
+
+.grid-pattern-dark {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+/* Efeito de perspectiva 3D para mockups */
+.perspective-3d {
+  perspective: 1200px;
+}
+
+.rotate-3d-left {
+  transform: rotateY(-8deg) rotateX(2deg) rotateZ(-1deg);
+  transition: transform 0.5s ease-out;
+}
+
+.rotate-3d-left:hover {
+  transform: rotateY(-3deg) rotateX(1deg) rotateZ(0deg);
+}
+
+/* Ocultar barra de rolagem */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
